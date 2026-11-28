@@ -1,4 +1,3 @@
-
 body {
   margin: 0;
   font-family: arial, sans-serif;
@@ -10,25 +9,28 @@ body {
   margin-left: auto;
 }
 
+/* Было .page h1 — стал h1 */
 h1 {
-  font-size: 32px;
-}
-
-a {
-  color: #2980b9;
-  text-decoration: none;
+  font-size: 12px;
 }
 
 p {
   line-height: 24px;
 }
 
-.page h1 {
-  font-size: 12px;
-}
-
-.page a {
+/* Было .page a — стал a */
+a {
   text-decoration: underline;
   color: #f00000;
 }
 
+/* Исходное правило перенесено в конец */
+h1 {
+  font-size: 32px;
+}
+
+/* Исходное правило перенесено в конец */
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
